@@ -1,0 +1,10 @@
+<br />
+<b>Warning</b>:  PHP Startup: Unable to load dynamic library 'curl' (tried: C:\Users\Владимир\php\ext\curl (Не найден указанный модуль), C:\Users\Владимир\php\ext\php_curl.dll (Не найден указанный модуль)) in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  PHP Startup: Unable to load dynamic library 'mbstring' (tried: C:\Users\Владимир\php\ext\mbstring (Не найден указанный модуль), C:\Users\Владимир\php\ext\php_mbstring.dll (Не найден указанный модуль)) in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  PHP Startup: Unable to load dynamic library 'openssl' (tried: C:\Users\Владимир\php\ext\openssl (Не найден указанный модуль), C:\Users\Владимир\php\ext\php_openssl.dll (Не найден указанный модуль)) in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  PHP Startup: Unable to load dynamic library 'pdo_sqlite' (tried: C:\Users\Владимир\php\ext\pdo_sqlite (Не найден указанный модуль), C:\Users\Владимир\php\ext\php_pdo_sqlite.dll (Не найден указанный модуль)) in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  PHP Startup: Unable to load dynamic library 'sqlite3' (tried: C:\Users\Владимир\php\ext\sqlite3 (Не найден указанный модуль), C:\Users\Владимир\php\ext\php_sqlite3.dll (Не найден указанный модуль)) in <b>Unknown</b> on line <b>0</b><br />

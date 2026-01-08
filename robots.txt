@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /lang/
+Disallow: /php/
+Disallow: /plugins/
+Disallow: /404
+
+Sitemap: https://bsl-lab.ru/sitemap.xml

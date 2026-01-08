@@ -1,0 +1,20 @@
+# Редирект с http на https создан автоматически при заказе бесплатного ssl-сертификата
+RewriteEngine On
+RewriteCond %{SERVER_PORT} !^443$
+RewriteRule .* https://%{SERVER_NAME}%{REQUEST_URI} [R=301,L]
+
+# --- НОВЫЕ ПРАВИЛА ДЛЯ ЧПУ ---
+
+# 1. Убираем .php из видимого URL в браузере (внешний редирект)
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+# 2. Обрабатываем запросы к главной странице (index)
+RewriteRule ^index$ / [R=301,L]
+
+# 3. Внутренне перенаправляем "чистые" URL на соответствующие .php файлы
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*?)/?$ $1.php [L,QSA]
+
